@@ -46,7 +46,7 @@ export function HomePage() {
             <a className="btn btn-light" href={bookingUrl}>Записаться</a>
           </div>
         </div>
-        <div className="hero-visual">
+        <div className="hero-visual desktop-only-visual">
           <img src="/beauty-bar-baby-logo.png" alt="Логотип Beauty bar Baby" />
         </div>
       </section>

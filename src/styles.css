@@ -747,6 +747,10 @@ img {
 }
 
 @media (max-width: 860px) {
+  .desktop-only-visual {
+    display: none !important;
+  }
+
   .menu-button {
     display: inline-flex;
   }
@@ -787,11 +791,11 @@ img {
   .hero {
     min-height: auto;
     padding-top: 56px;
+    padding-bottom: 18px;
   }
 
   .hero-visual {
-    min-height: 340px;
-    border-radius: 26px;
+    display: none !important;
   }
 
   .benefits-grid,
